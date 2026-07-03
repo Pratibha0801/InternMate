@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "start": "node server.js"
+  },
+
+
+  "dependencies": {
+    "react-beautiful-dnd": "^13.1.1"
+  }
+}
